@@ -1,6 +1,6 @@
 1. git init ---> only one time
 2. link copy  -> only one time
-3. git add
+3. git add .
 4. git commit -m "meesage"
 5. check the branch ----> only 1 check when add git link
 git branch
